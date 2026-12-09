@@ -3,5 +3,14 @@
   <channel>
     <title>Super Dock</title>
     <language>pt-BR</language>
+    <item>
+      <title>Super Dock 1.1</title>
+      <pubDate>Thu, 10 Dec 2026 00:06:15 +0100</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>O que mudou</h3><ul><li>Atalho da dock + número: depois do atalho (teclado ou botão do mouse), aperte 1 a 9 (ou 0 para o 10º) em até 3 segundos para abrir o item daquela posição; a aba Atalho de cada dock mostra como funciona</li><li>Atualização automática: o Super Dock avisa por notificação quando há versão nova e se atualiza sozinho</li><li>Calendário com visão de mês, semana e dia, mostrando os eventos das agendas do Mac que você escolher</li><li>Vários relógios na mesma dock, cada um com seu fuso</li><li>Clima: clique no widget para buscar e trocar a cidade</li><li>CPU, GPU e Memória: pare o mouse no widget para ver todos os processos, do que mais consome para o que menos</li><li>Separador para dividir os ícones da dock em grupos</li><li>Docks soltas aparecem com animação (espiral na circular, do centro na barra) e visual de vidro</li><li>Clicar num app da dock traz as janelas de volta mesmo minimizadas</li></ul>]]></description>
+      <enclosure url="https://github.com/weslleymaac/super-dock-releases/releases/download/v1.1/Super-Dock-1.1.zip" type="application/octet-stream" sparkle:edSignature="D+xZ6fwUdcryOIm/MGgmzmPJIgk3yLYqvwzetHmwTDrFHtnEA1hkRm7J0hraOF1cWasfj5FWXN4brNzNg6t+DA==" length="3888850" />
+    </item>
   </channel>
 </rss>
