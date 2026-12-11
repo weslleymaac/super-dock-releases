@@ -4,6 +4,15 @@
     <title>Super Dock</title>
     <language>pt-BR</language>
     <item>
+      <title>Super Dock 1.3</title>
+      <pubDate>Fri, 11 Dec 2026 15:17:05 +0100</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>O que mudou</h3><ul><li>Novo módulo Clipboard: histórico do que você copia (textos, links, imagens, arquivos, cores e códigos), com busca, filtros por tipo, fixar e colar com Enter ou ⌘1–9. Abre com ⇧⌘V, embaixo ou no centro da tela, e guarda de 1 dia a 1 mês</li><li>Clipboard: cola exatamente onde está o cursor, no app em que você estava — texto, imagem ou qualquer arquivo (vídeo, áudio, PDF, documentos), com prévia de imagens e vídeos</li><li>Janela do app redesenhada: coluna de módulos à esquerda (Janelas, Dock, Alt Tab, Clipboard e Ajustes); &quot;Apps&quot; virou &quot;Dock&quot;</li><li>Menu da barra mais limpo: cada módulo com seu liga/desliga, sem a grade de layouts</li><li>Alt Tab instantâneo e na ordem de uso dos apps, como no Mac: um toque rápido volta para o último app, e a janela escolhida sempre vem para a frente</li><li>Dock mais rápida: abre mais depressa, pastas abrem na hora (e vêm para a frente se já estiverem abertas) e apps já abertos vêm para a frente no clique</li><li>Calendário: crie eventos pela dock (botão + ou clique num horário vazio na visão Dia), escolhendo a agenda</li><li>Calendário: botão direito para criar, editar e excluir eventos; arraste para mudar o horário e puxe a borda de baixo para mudar a duração</li><li>Calendário: em agendas do Google, convide pessoas e crie link do Google Meet (abre o Google Agenda já preenchido)</li><li>Calendário: visão Dia com visual novo (cores das agendas, hora atual marcada, eventos passados mais claros)</li><li>Widgets de leitura e gravação de disco: escolha o Mac ou um SSD, pendrive ou HD plugado</li></ul>]]></description>
+      <enclosure url="https://github.com/weslleymaac/super-dock-releases/releases/download/v1.3/Super-Dock-1.3.zip" type="application/octet-stream" sparkle:edSignature="PDE1Azf5EXRxZHWVCuM/dl6w5gfnPlz61dHKWGgv/STZKpKEDY8r2iqaZbMcrOi99vWaMhD/gu/jTMLGPUgiAw==" length="4366631" />
+    </item>
+    <item>
       <title>Super Dock 1.2</title>
       <pubDate>Thu, 10 Dec 2026 00:33:22 +0100</pubDate>
       <sparkle:version>3</sparkle:version>
